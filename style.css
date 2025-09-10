@@ -1,0 +1,27 @@
+.line {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 6px;
+}
+
+.container {
+  border-radius: 20px;
+  margin-top: 23.5px;
+  margin-left: 0px;
+  margin-right: 80px;
+  background-color: rgb(255, 253, 253);
+  text-align: center;
+  width: 14%;
+  position: relative;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #0288d1;
+  margin: -25px auto;
+  position: relative;
+}
